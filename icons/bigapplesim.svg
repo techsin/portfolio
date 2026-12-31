@@ -1,0 +1,7 @@
+<!-- Black and white. The thin white edge keeps the tile visible in dark tabs. favicon.ico and apple-touch-icon.png are made from it. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="7" fill="#fff"/>
+  <rect x="1" y="1" width="30" height="30" rx="6" fill="#000"/>
+  <path fill="#fff" d="M4 26V16h6v10zM12 26V6h8v20zM22 26V12h6v14z"/>
+  <path fill="#000" d="M14 10h4v2h-4zM14 14h4v2h-4zM14 18h4v2h-4zM24 16h2v2h-2zM24 20h2v2h-2zM6 20h2v2H6z"/>
+</svg>
